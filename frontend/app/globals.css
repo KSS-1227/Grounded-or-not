@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; --bg: #08090b; --panel: #101114; --border: #26272d; --muted: #8c8e98; --text: #f5f5f6; }
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(ellipse at 50% -20%, #171a22 0%, var(--bg) 55%); color: var(--text); font-family: Arial, Helvetica, sans-serif; min-height: 100vh; }
+button, textarea { font: inherit; }
+.shell { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
+.topbar { height: 70px; border-bottom: 1px solid #1d1e23; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -.3px; }
+.brand-icon { width: 28px; height: 28px; border-radius: 8px; background: #e8e8eb; color: #111; display: grid; place-items: center; font-size: 15px; }
+.pill { color: #a6a7af; border: 1px solid #303139; border-radius: 999px; padding: 6px 10px; font-size: 11px; }
+.hero { text-align: center; padding: 58px 0 34px; }
+.eyebrow { color: #a5a7b1; text-transform: uppercase; letter-spacing: 1.6px; font-size: 11px; }
+.hero h1 { font-size: clamp(36px, 6vw, 58px); letter-spacing: -2.8px; margin: 14px 0 12px; line-height: 1.05; }
+.hero h1 span { color: #898b96; }
+.hero p { margin: 0; color: var(--muted); font-size: 15px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.panel { background: rgba(16,17,20,.88); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.panel-head { padding: 15px 17px; border-bottom: 1px solid #25262b; display: flex; justify-content: space-between; align-items: center; }
+.panel-title { font-size: 13px; font-weight: 600; }
+.panel-sub { color: #777985; font-size: 11px; }
+.panel textarea { display: block; resize: vertical; width: 100%; min-height: 180px; border: 0; outline: 0; padding: 16px 17px; background: transparent; color: #d6d7dc; font-size: 13px; line-height: 1.65; }
+.panel textarea::placeholder { color: #62646d; }
+.actions { display: flex; justify-content: center; margin: 22px 0 35px; }
+.primary { border: 0; border-radius: 8px; color: #101114; background: #f1f1f2; font-weight: 650; font-size: 13px; padding: 12px 19px; cursor: pointer; transition: .15s; }
+.primary:hover { background: #d8d8dc; transform: translateY(-1px); }
+.primary:disabled { opacity: .55; cursor: wait; transform: none; }
+.results { padding-bottom: 60px; }
+.results-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 13px; }
+.results-top h2 { font-size: 16px; margin: 0; }
+.secondary { background: transparent; border: 1px solid #35363e; border-radius: 7px; color: #c4c5cb; font-size: 11px; padding: 8px 11px; cursor: pointer; }
+.summary { display: flex; gap: 22px; color: #a9abb4; font-size: 12px; padding: 13px 15px; border-bottom: 1px solid #25262b; }
+.summary strong { color: #f0f0f2; }
+.claim { padding: 17px 16px; border-bottom: 1px solid #25262b; }
+.claim:last-child { border-bottom: 0; }
+.claim-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; }
+.claim-text { font-size: 14px; line-height: 1.5; }
+.badge { flex: none; border-radius: 5px; padding: 5px 7px; font-size: 9px; letter-spacing: .5px; font-weight: 700; }
+.SUPPORTED { color: #6fe0ac; background: #123326; }.PARTIALLY_SUPPORTED { color: #f3c66c; background: #392c14; }.NOT_SUPPORTED { color: #ff8888; background: #3c1d20; }.CONTRADICTED { color: #ff737a; background: #481d24; }
+.evidence { margin-top: 13px; padding: 11px 12px; border-left: 2px solid #555763; background: #15161a; color: #aeb0b8; font-size: 12px; line-height: 1.55; }
+.evidence-label { display: block; color: #737580; text-transform: uppercase; letter-spacing: 1px; font-size: 9px; margin-bottom: 5px; }
+.score { color: #777985; font-size: 10px; margin-top: 9px; }
+.error { color: #ff999e; background: #2a171a; border: 1px solid #52272c; border-radius: 8px; padding: 12px 14px; margin: 0 0 18px; font-size: 13px; }
+.empty { text-align: center; color: #858791; padding: 28px; font-size: 13px; }
+.missing { padding: 14px 16px; border-top: 1px solid #25262b; color: #aeb0b8; font-size: 12px; }
+@media(max-width:700px) { .shell { width: calc(100% - 28px); }.hero { padding: 43px 0 27px; }.grid { grid-template-columns: 1fr; gap: 12px; }.panel textarea { min-height: 150px; }.summary { flex-wrap: wrap; gap: 10px 18px; } }
+
