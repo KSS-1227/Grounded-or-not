@@ -31,7 +31,7 @@ I built this project as a take-home assignment focused on evaluating AI-generate
 - Python
 
 **NLP**
-- Sentence Transformers (`paraphrase-MiniLM-L3-v2`)
+- Sentence Transformers (`sentence-transformers/paraphrase-MiniLM-L3-v2`)
 
 ## Running Locally
 
