@@ -29,7 +29,9 @@ FastAPI
 Python
 AI/NLP:
 
-Sentence Transformers (all-MiniLM-L6-v2)
+Sentence Transformers (`sentence-transformers/paraphrase-MiniLM-L3-v2`)
+
+The L3 model retains 384-dimensional sentence embeddings while using 17.4M parameters, compared with 22.7M for the previous L6 model. Its published safetensors weights are 69.6 MB versus 90.9 MB, reducing model transfer and load work for small Render instances.
 
 Running Locally
 
@@ -69,4 +71,4 @@ CONTRADICTED
 
 Live Demo-  https://grounded-wine.vercel.app
 Backend -https://grounded-or-not.onrender.com
-If frontend says failed to fetch plz refresh the backend url as render sleeps after 5 min 
+If frontend says failed to fetch plz refresh the backend url as render sleeps after 5 min

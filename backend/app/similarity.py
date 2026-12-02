@@ -2,7 +2,7 @@
 
 from functools import lru_cache
 
-MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+MODEL_NAME = "sentence-transformers/paraphrase-MiniLM-L3-v2"
 
 
 @lru_cache(maxsize=1)
