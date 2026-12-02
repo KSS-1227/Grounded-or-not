@@ -68,3 +68,5 @@ SUPPORTED
 CONTRADICTED
 
 Live Demo-  https://grounded-wine.vercel.app
+Backend -https://grounded-or-not.onrender.com
+If frontend says failed to fetch plz refresh the backend url as render sleeps after 5 min 
